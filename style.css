@@ -194,8 +194,8 @@ nav,
 }
 
 .darkTheme .mailButton {
-    background-color: white;
-    color: #242424;
+    background-color: white; 
+    color: #242424 !important;
 }
 
 
@@ -252,7 +252,7 @@ Landing
     border: none;
     background-color: #242424;
     color: white;
-    position: absolute;
+    position: fixed;
     bottom: 32px;
     right: 40px;
 }
@@ -338,6 +338,10 @@ nav {
 Projects
 
 */
+
+.project {
+    padding-bottom: 50px;
+}
 
 .sectionTitle {
     text-align: center;
